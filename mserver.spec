@@ -1,7 +1,7 @@
 Summary:	C-Mserver Masqdialer daemon
 Name:		mserver
 Version:	0.5.5
-Release:	13
+Release:	14
 License:	GPLv2+
 Group:		Networking/Other
 Url:		https://w3.cpwright.com/mserver
@@ -91,11 +91,11 @@ fi
 
 %prep
 %setup -q
-%patch0 -p1
-%patch1
-%patch2
-%patch3 -p1 -b .errno
-%patch4 -p1 -b .gcc4
+%patch 0 -p1
+%patch 1
+%patch 2
+%patch 3 -p1 -b .errno
+%patch 4 -p1 -b .gcc4
 
 %build
 #First clean up CVS files for rpmlint:
